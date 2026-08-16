@@ -1,0 +1,100 @@
+/* Global Styles - Black, White, and Deep Blue Theme */
+
+/* Color Palette */
+:root {
+  --primary-black: #000000;
+  --secondary-black: #0f0f0f;
+  --dark-bg: #1a1a2e;
+  --deep-blue: #1e3a8a;
+  --blue-hover: #1e40af;
+  --blue-light: #60a5fa;
+  --blue-accent: #3b82f6;
+  --white: #ffffff;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+}
+
+/* Link Styles */
+a {
+  color: var(--blue-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+/* Button Styles */
+button {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--deep-blue);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--blue-hover);
+}
+
+/* Text Selection */
+::selection {
+  background-color: var(--deep-blue);
+  color: var(--white);
+}
+
+/* Input Fields */
+input {
+  background-color: var(--gray-900);
+  border: 2px solid var(--deep-blue);
+  color: var(--white);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--blue-light);
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.3);
+}
+
+/* General Text */
+p, span, h1, h2, h3, h4, h5, h6 {
+  color: var(--white);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  body {
+    font-size: 0.875rem;
+  }
+  
+  h1 {
+    font-size: 1.875rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+}
