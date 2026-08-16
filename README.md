@@ -17,7 +17,14 @@ A sleek and responsive blog platform built with React 19 and Tailwind CSS v4. It
 
 ## 🛠️ Tech Stack
 
-LayerTechnologyUI LibraryReact 19Build ToolVite 8StylingTailwind CSS v4 (`@tailwindcss/vite`)RoutingReact Router DOMAPI IntegrationFetch APIState ManagementReact Context
+| Layer | Technology |
+|---|---|
+| ⚛️ **Frontend** | React 19 |
+| ⚡ **Build Tool** | Vite 8 |
+| 🎨 **Styling** | Tailwind CSS v4 · `@tailwindcss/vite` |
+| 🧭 **Routing** | React Router DOM |
+| 🔗 **API Integration** | Fetch API |
+| 🧠 **State Management** | React Context API |
 
 ## 📂 Project Structure
 
